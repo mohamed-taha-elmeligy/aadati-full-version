@@ -62,10 +62,9 @@ Request -> Security filter chain -> Controllers -> Services -> Repositories -> P
 
 Diagrams:
 
-- [Runtime architecture](./docs/architecture/aadati-runtime-architecture.html): request flow, security, caching, async events, job engine
-- [Code dependency graph](./graphify-out/graph.html): generated with [Graphify](https://github.com/Graphify-Labs/graphify), with a plain-language summary in [`GRAPH_REPORT.md`](./graphify-out/GRAPH_REPORT.md)
+- [Runtime architecture](./docs/architecture/aadati-runtime-architecture.html): request flow, security, caching, async events, and job engine.
 
-Both diagrams are tool-generated from the codebase. Download the HTML files and open them locally, since GitHub shows them as source.
+The diagram is tool-generated from the codebase. Download the HTML file and open it locally, since GitHub displays it as source.
 
 ---
 
